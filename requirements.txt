@@ -1,0 +1,9 @@
+langchain
+langchain-community
+fastapi
+uvicorn
+ollama
+langchain-chroma
+chromadb
+sentence-transformers
+faiss-cpu
